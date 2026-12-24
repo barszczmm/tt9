@@ -322,6 +322,9 @@
 	<string name="pref_auto_mind_reading_summary">Настройване на предсказванията за следваща дума. (При устройства с по-ниска производителност тази функция може да забави писането и да увеличи разхода на батерия)</string>
 	<string name="pref_auto_mind_reading_guess">Предсказване на следваща дума</string>
 	<string name="pref_auto_mind_reading_guess_summary">Показване на предсказвания за следваща дума преди да започнете да пишете. (Не е възможно на всички езици)</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok">Приемане на предсказанията с OK</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok_summary_on">Натиснете OK, за да въведете избраното предсказание за следваща дума.</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok_summary_off">OK пренебрегва предсказанията за следваща дума и изпълнява стандартното си действие, например въвеждане на нов ред. Докоснете предсказание, за да го изберете.</string>
 	<string name="pref_auto_mind_reading_complete">Автодовършване</string>
 	<string name="pref_auto_mind_reading_in_all_fields">Активиране във всички текстови полета</string>
 	<string name="pref_category_unfolded_appearance">Изглед при разгънато устройство</string>

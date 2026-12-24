@@ -7,6 +7,14 @@
 		android:title="@string/pref_auto_mind_reading_guess" />
 
 	<SwitchPreferenceCompat
+		android:defaultValue="true"
+		android:key="auto_mind_reading_accept_guess_with_ok"
+		android:dependency="auto_mind_reading_guess"
+		android:title="@string/pref_auto_mind_reading_accept_guess_with_ok"
+		android:summaryOn="@string/pref_auto_mind_reading_accept_guess_with_ok_summary_on"
+		android:summaryOff="@string/pref_auto_mind_reading_accept_guess_with_ok_summary_off" />
+
+	<SwitchPreferenceCompat
 		android:defaultValue="false"
 		android:key="auto_mind_reading_complete"
 		android:summary="@string/pref_auto_mind_reading_complete_summary"

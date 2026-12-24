@@ -322,6 +322,9 @@
 	<string name="pref_auto_mind_reading_summary">Configurer les prédictions du mot suivant. (Sur les appareils moins puissants, cette fonction peut ralentir la saisie et vider la batterie plus rapidement)</string>
 	<string name="pref_auto_mind_reading_guess">Prédictions du mot suivant</string>
 	<string name="pref_auto_mind_reading_guess_summary">Afficher des prédictions du mot suivant avant de commencer à saisir. (Non disponible dans toutes les langues)</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok">Accepter les prédictions avec OK</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok_summary_on">Appuyer sur OK pour saisir la prédiction du mot suivant sélectionnée.</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok_summary_off">OK ignore les prédictions du mot suivant et effectue son action par défaut, comme insérer une nouvelle ligne. Touchez une prédiction pour la sélectionner.</string>
 	<string name="pref_auto_mind_reading_complete">Saisie semi-automatique</string>
 	<string name="pref_auto_mind_reading_in_all_fields">Activer dans tous les champs de texte</string>
 	<string name="pref_category_unfolded_appearance">Apparence en mode déplié</string>

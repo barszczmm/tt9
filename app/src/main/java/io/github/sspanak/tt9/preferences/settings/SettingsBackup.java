@@ -77,6 +77,7 @@ public class SettingsBackup extends SettingsStatic {
 			put("pref_input_mode", new JSONObject().put("t", "int").put("v", getInputMode()));
 			put("pref_text_case", new JSONObject().put("t", "int").put("v", getTextCase()));
 			put("auto_mind_reading_guess", new JSONObject().put("t", "boolean").put("v", getMindReadingGuess()));
+			put("auto_mind_reading_accept_guess_with_ok", new JSONObject().put("t", "boolean").put("v", getMindReadingAcceptGuessWithOk()));
 			put("auto_mind_reading_complete", new JSONObject().put("t", "boolean").put("v", getMindReadingComplete()));
 			put("auto_mind_reading_sort_predictions_last", new JSONObject().put("t", "boolean").put("v", getMindReadingSortPredictionsLast()));
 			put("auto_mind_reading_in_all_fields", new JSONObject().put("t", "boolean").put("v", getMindReadingInAllFields()));

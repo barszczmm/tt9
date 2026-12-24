@@ -323,6 +323,9 @@
 	<string name="pref_auto_mind_reading_summary">Volgende-woordvoorspellingen configureren. (Op minder krachtige apparaten kan deze functie typen vertragen en de batterij sneller leegmaken)</string>
 	<string name="pref_auto_mind_reading_guess">Voorspellingen van volgende woorden</string>
 	<string name="pref_auto_mind_reading_guess_summary">Toon voorspellingen voor het volgende woord voordat je begint met typen. (Niet beschikbaar in alle talen)</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok">Voorspellingen accepteren met OK</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok_summary_on">Druk op OK om de geselecteerde voorspelling voor het volgende woord in te voeren.</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok_summary_off">OK negeert de voorspellingen voor het volgende woord en voert de standaardactie uit, zoals een nieuwe regel invoegen. Tik op een voorspelling om deze te selecteren.</string>
 	<string name="pref_auto_mind_reading_complete">Automatisch aanvullen</string>
 	<string name="pref_auto_mind_reading_in_all_fields">In alle tekstvelden inschakelen</string>
 	<string name="pref_category_unfolded_appearance">Weergave uitgeklapt</string>

@@ -322,6 +322,9 @@
 	<string name="pref_auto_mind_reading_summary">Configurar las predicciones de la siguiente palabra. (En dispositivos menos potentes, esta función puede ralentizar la escritura y agotar la batería más rápido)</string>
 	<string name="pref_auto_mind_reading_guess">Predicciones de la siguiente palabra</string>
 	<string name="pref_auto_mind_reading_guess_summary">Mostrar predicciones de la siguiente palabra antes de empezar a escribir. (No disponible en todos los idiomas)</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok">Aceptar predicciones con OK</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok_summary_on">Pulsar OK para escribir la predicción seleccionada de la siguiente palabra.</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok_summary_off">OK ignora las predicciones de la siguiente palabra y realiza su acción predeterminada, como insertar una nueva línea. Toque una predicción para seleccionarla.</string>
 	<string name="pref_auto_mind_reading_complete">Autocompletado</string>
 	<string name="pref_auto_mind_reading_in_all_fields">Activar en todos los campos de texto</string>
 	<string name="pref_category_unfolded_appearance">Apariencia en modo desplegado</string>
