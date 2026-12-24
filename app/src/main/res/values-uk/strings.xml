@@ -333,6 +333,9 @@
 	<string name="pref_auto_mind_reading_summary">Налаштувати передбачення наступного слова. (На менш продуктивних пристроях ця функція може сповільнювати введення та швидше розряджати батарею)</string>
 	<string name="pref_auto_mind_reading_guess">Передбачення наступного слова</string>
 	<string name="pref_auto_mind_reading_guess_summary">Показувати передбачення наступного слова до початку введення. (Не для всіх мов)</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok">Приймати передбачення через OK</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok_summary_on">Натисніть OK, щоб ввести вибране передбачення наступного слова.</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok_summary_off">OK ігнорує передбачення наступного слова та виконує дію за замовчуванням, наприклад вставляє новий рядок. Торкніться передбачення, щоб вибрати його.</string>
 	<string name="pref_auto_mind_reading_complete">Автодоповнення</string>
 	<string name="pref_auto_mind_reading_in_all_fields">Увімкнути в усіх текстових полях</string>
 	<string name="pref_category_unfolded_appearance">Вигляд у розгорнутому режимі</string>

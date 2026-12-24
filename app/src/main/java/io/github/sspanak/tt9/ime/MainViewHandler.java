@@ -68,9 +68,11 @@ abstract public class MainViewHandler extends HotkeyHandler {
 
 
 	@Override
-	public boolean onOK() {
-		mainView.renderClickFn(KeyEvent.KEYCODE_ENTER);
-		return super.onOK();
+	protected boolean onOK(int fromKey) {
+		if (fromKey == KeyEvent.KEYCODE_ENTER) {
+			mainView.renderClickFn(fromKey);
+		}
+		return super.onOK(fromKey);
 	}
 
 

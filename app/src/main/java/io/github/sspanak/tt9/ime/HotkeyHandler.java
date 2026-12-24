@@ -71,6 +71,12 @@ public abstract class HotkeyHandler extends CommandHandler {
 
 
 	@Override public boolean onOK() {
+		if (!settings.getMindReadingAcceptGuessWithOk() && suggestionOps.containsOnlyGuesses()) {
+			// discard the next-word predictions, so that OK performs its default action (e.g. types a new line)
+			suggestionOps.clear();
+			mindReader.clearContext();
+		}
+
 		return onOK(KeyEvent.KEYCODE_ENTER);
 	}
 

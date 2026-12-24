@@ -95,6 +95,9 @@
 	<string name="pref_auto_mind_reading_summary">Configure next-word predictions. (On low-end devices, this function may cause typing lag and may drain the battery faster)</string>
 	<string name="pref_auto_mind_reading_guess">Next-Word Predictions</string>
 	<string name="pref_auto_mind_reading_guess_summary">Show next-word predictions before you start typing. (Not available in all languages)</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok">Accept Predictions with OK</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok_summary_on">Press OK to type the selected next-word prediction.</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok_summary_off">OK ignores the next-word predictions and performs its default action, such as typing a new line. Tap a prediction to select it.</string>
 	<string name="pref_auto_mind_reading_complete">Autocomplete</string>
 	<string name="pref_auto_mind_reading_complete_summary">Show word completions after you type the first letter. (Not available in all languages)</string>
 	<string name="pref_auto_mind_reading_in_all_fields">Enable in All Text Fields</string>

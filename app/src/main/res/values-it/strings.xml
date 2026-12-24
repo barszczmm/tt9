@@ -325,6 +325,9 @@
 	<string name="pref_auto_mind_reading_summary">Configura le predizioni della parola successiva. (Sui dispositivi meno potenti, questa funzione può rallentare la digitazione e consumare la batteria più rapidamente)</string>
 	<string name="pref_auto_mind_reading_guess">Predizioni parola successiva</string>
 	<string name="pref_auto_mind_reading_guess_summary">Mostra predizioni della parola successiva prima di iniziare a digitare. (Non disponibile in tutte le lingue)</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok">Accetta le predizioni con OK</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok_summary_on">Premere OK per inserire la predizione selezionata della parola successiva.</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok_summary_off">OK ignora le predizioni della parola successiva ed esegue l’azione predefinita, ad esempio inserire una nuova riga. Toccare una predizione per selezionarla.</string>
 	<string name="pref_auto_mind_reading_complete">Completamento automatico</string>
 	<string name="pref_auto_mind_reading_in_all_fields">Abilita in tutti i campi di testo</string>
 	<string name="pref_category_unfolded_appearance">Aspetto in modalità aperta</string>

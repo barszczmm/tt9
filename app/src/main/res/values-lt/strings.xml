@@ -331,6 +331,9 @@
 	<string name="pref_auto_mind_reading_summary">Konfigūruoti kito žodžio prognozes. (Mažesnio našumo įrenginiuose ši funkcija gali sulėtinti rašymą ir greičiau eikvoti bateriją)</string>
 	<string name="pref_auto_mind_reading_guess">Kito žodžio prognozės</string>
 	<string name="pref_auto_mind_reading_guess_summary">Rodyti kito žodžio prognozes prieš pradedant rašyti. (Prieinama ne visomis kalbomis)</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok">Priimti prognozes su OK</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok_summary_on">Paspauskite OK, kad įvestumėte pasirinktą kito žodžio prognozę.</string>
+	<string name="pref_auto_mind_reading_accept_guess_with_ok_summary_off">OK nepaiso kito žodžio prognozių ir atlieka numatytąjį veiksmą, pvz., įterpia naują eilutę. Bakstelėkite prognozę, kad ją pasirinktumėte.</string>
 	<string name="pref_auto_mind_reading_complete">Automatinis užbaigimas</string>
 	<string name="pref_auto_mind_reading_in_all_fields">Įjungti visuose teksto laukuose</string>
 	<string name="pref_category_unfolded_appearance">Išskleisto įrenginio išvaizda</string>

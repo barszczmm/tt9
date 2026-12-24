@@ -28,6 +28,10 @@ public class SettingsMindReading extends SettingsKeyChars {
 		return prefs.getBoolean("auto_mind_reading_guess", false);
 	}
 
+	public boolean getMindReadingAcceptGuessWithOk() {
+		return prefs.getBoolean("auto_mind_reading_accept_guess_with_ok", true);
+	}
+
 	public boolean getMindReadingComplete() {
 		return prefs.getBoolean("auto_mind_reading_complete", false);
 	}
